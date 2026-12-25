@@ -1,0 +1,15 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Flutter 3.50 transitional deprecation notice for package:flutter/material.dart
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**
+
+linter:
+  rules:
+    unawaited_futures: true
+    prefer_const_constructors: true
+    prefer_const_declarations: true
