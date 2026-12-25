@@ -9,7 +9,7 @@
 
 ## Install on Android (APK)
 
-Download the latest signed **`lumenfold-v1.0.0-release.apk`** directly from the [GitHub Releases](https://github.com/pitamar123/lumenfold/releases) page — 100% offline, zero accounts, zero ads, zero `INTERNET` permission.
+Download the signed **`lumenfold-v1.0.0-arm64.apk`** (16.6 MB, recommended for modern Android phones) from [GitHub Releases](https://github.com/pitamar123/lumenfold/releases/tag/v1.0.0) or directly via [releases/lumenfold-v1.0.0-arm64.apk](https://github.com/pitamar123/lumenfold/raw/main/releases/lumenfold-v1.0.0-arm64.apk) — 100% offline, zero accounts, zero ads, zero `INTERNET` permission.
 
 ---
 
